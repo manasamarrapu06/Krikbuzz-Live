@@ -1,7 +1,7 @@
 """Cricket rules and the demo simulator. Single writer: run ONE server process."""
 import asyncio, random
 from sqlalchemy import select
-from .db import Session, Ball
+from db import Session, Ball
 
 subscribers: dict[str, set[asyncio.Queue]] = {}
 
