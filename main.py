@@ -5,8 +5,8 @@ from fastapi import FastAPI, Depends, HTTPException, Header, WebSocket, WebSocke
 from pydantic import BaseModel, Field
 from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
-from .db import Base, engine, Session, User, Match
-from . import sim
+from db import Base, engine, Session, User, Match
+import sim
 
 SECRET = os.getenv("JWT_SECRET") or secrets.token_hex(32)
 INTERVAL = float(os.getenv("SIM_INTERVAL", "2.5"))
